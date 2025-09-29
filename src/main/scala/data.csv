@@ -1,0 +1,6 @@
+Avenue,FixedDeposits,PPF,Gold,StockMarket,Objective,Factor,ExpectedReturn
+Fixed Deposits,5,3,2,No,Savings for Future,Risk,10%-20%
+PPF,6,4,7,No,Savings for Future,Returns,10%-20%
+Gold,2,5,8,Yes,Wealth Creation,Growth,20%-30%
+Mutual Fund,4,2,6,Yes,Wealth Creation,Returns,20%-30%
+Equity,3,1,9,Yes,Wealth Creation,Risk,30%-40%
